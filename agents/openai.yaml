@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Project Bootstrap"
+  short_description: "Set up research principles, workspaces, and stages"
+  default_prompt: "Use $research-project-bootstrap to establish a research project with evidence standards, clear workspace roles, and a staged plan."
