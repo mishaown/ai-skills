@@ -1,0 +1,5 @@
+
+# Preserve imported upstream skill bytes, including original line endings.
+skills/nature-*/** -text
+skills/paper-framework-figure-studio-pro/** -text
+skills/scientific-figure-making/** -text

@@ -1,0 +1,184 @@
+[
+  {
+    "skill": "nature-academic-search",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-academic-search",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 54
+  },
+  {
+    "skill": "nature-citation",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-citation",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 17
+  },
+  {
+    "skill": "nature-data",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-data",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 15
+  },
+  {
+    "skill": "nature-downloader",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-downloader",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 71
+  },
+  {
+    "skill": "nature-experiment-log",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-experiment-log",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 11
+  },
+  {
+    "skill": "nature-figure",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-figure",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 130
+  },
+  {
+    "skill": "nature-image2ppt",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-image2ppt",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 91
+  },
+  {
+    "skill": "nature-literature-pipeline",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-literature-pipeline",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 12
+  },
+  {
+    "skill": "nature-paper-card",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-paper-card",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 22
+  },
+  {
+    "skill": "nature-paper-to-patent",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-paper-to-patent",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 69
+  },
+  {
+    "skill": "nature-paper-trans",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-paper-trans",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 13
+  },
+  {
+    "skill": "nature-paper-xray",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-paper-xray",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 7
+  },
+  {
+    "skill": "nature-paper2ppt",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-paper2ppt",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 19
+  },
+  {
+    "skill": "nature-paper2word",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-paper2word",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 10
+  },
+  {
+    "skill": "nature-polishing",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-polishing",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 33
+  },
+  {
+    "skill": "nature-proposal-writer",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-proposal-writer",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 36
+  },
+  {
+    "skill": "nature-reader",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-reader",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 20
+  },
+  {
+    "skill": "nature-ref-verifier",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-ref-verifier",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 6
+  },
+  {
+    "skill": "nature-response",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-response",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 38
+  },
+  {
+    "skill": "nature-reviewer",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-reviewer",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 21
+  },
+  {
+    "skill": "nature-shared",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-shared",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 21
+  },
+  {
+    "skill": "nature-social-science",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-social-science",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 14
+  },
+  {
+    "skill": "nature-statistics",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-statistics",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 11
+  },
+  {
+    "skill": "nature-writing",
+    "repo": "Yuan1z0825/nature-skills",
+    "source_path": "skills/nature-writing",
+    "commit": "7bff1d0539c0dfad6c30178bb93ce6dd8a5cebf8",
+    "files_verified": 77
+  },
+  {
+    "skill": "scientific-figure-making",
+    "repo": "ChenLiu-1996/figures4papers",
+    "source_path": "scientific-figure-making",
+    "commit": "0ddfbd3fc9892e804a3fa01ae46bd0d32617f2aa",
+    "files_verified": 6
+  },
+  {
+    "skill": "paper-framework-figure-studio-pro",
+    "repo": "c-narcissus/paper-framework-figure-studio-pro",
+    "source_path": "paper-framework-figure-studio-pro-v3.2.15f-skill.zip",
+    "commit": "77557418b4ca8c24fa8961206bf9b8f7f6d030e1",
+    "files_verified": 4160
+  }
+]
